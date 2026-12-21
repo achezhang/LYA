@@ -31,7 +31,7 @@ $rubyBin = Split-Path -Parent $jekyll
 if ($env:Path -notlike "*$rubyBin*") { $env:Path = "$rubyBin;$env:Path" }
 
 Write-Host ''
-Write-Host "  LYA 本地预览  →  http://localhost:4000/LYA/" -ForegroundColor Green
+Write-Host "  LYA 本地预览  →  http://localhost:4000/" -ForegroundColor Green
 Write-Host '  改完文件浏览器会自动刷新；按 Ctrl + C 停止。' -ForegroundColor DarkGray
 Write-Host ''
 

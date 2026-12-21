@@ -2,13 +2,15 @@
 
 李英爱（Lee Young Ae）影视作品与活动年表。仓库即网站源码，用 GitHub Pages 托管。
 
-- 线上站点：<https://achezhang.github.io/LYA/>
+- 线上站点：<https://lya.fan/>（绑定的自定义域名，`CNAME` 文件里就是它）
+- 备用地址：<https://achezhang.github.io/LYA/>（会自动跳转到自定义域名）
 - 构建方式：GitHub Pages 直接读取 `main` 分支根目录，Jekyll 渲染
 
 ## 目录结构
 
 ```
 _config.yml          站点配置（标题、描述、默认布局）
+CNAME                自定义域名 lya.fan，删掉这行就回到 achezhang.github.io/LYA/
 index.md             首页（官方账号、参考链接、年份入口）
 _layouts/default.html 全站页面模板（顶栏 + 年份切换 + 页脚）
 _includes/year-nav.html 年份切换导航
@@ -59,6 +61,6 @@ year: 2027
 powershell -ExecutionPolicy Bypass -File .\preview.ps1
 ```
 
-浏览器会自动打开 <http://localhost:4000/LYA/>，改文件后页面自动刷新。`Ctrl + C` 停止。
+浏览器会自动打开 <http://localhost:4000/>，改文件后页面自动刷新。`Ctrl + C` 停止。
 
 预览效果与线上一致：用的是同一套模板和样式；`_site/`、`.jekyll-cache/` 是构建产物，已在 `.gitignore` 中忽略。
