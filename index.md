@@ -4,7 +4,7 @@ title: 首页
 
 <div class="hero">
   <h1>李英爱的时光线</h1>
-  <p>Lee Young Ae · 1991 — 至今</p>
+  <p>1971.01.31 · 水瓶座 · 韩国首尔</p>
 </div>
 
 <iframe src="//player.bilibili.com/player.html?aid=67016184&amp;bvid=BV1p4411C7A2&amp;cid=116207366&amp;page=1&amp;autoplay=1&amp;muted=0" height="400" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
