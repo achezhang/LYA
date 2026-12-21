@@ -7,7 +7,7 @@ title: 首页
   <p>Lee Young Ae · 1991 — 至今</p>
 </div>
 
-<iframe src="//player.bilibili.com/player.html?aid=67016184&amp;bvid=BV1p4411C7A2&amp;cid=116207366&amp;page=1" height="400" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
+<iframe src="//player.bilibili.com/player.html?aid=67016184&amp;bvid=BV1p4411C7A2&amp;cid=116207366&amp;page=1&amp;autoplay=1&amp;muted=0" height="400" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <h2>按年份浏览</h2>
 
