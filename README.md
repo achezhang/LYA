@@ -1,86 +1,64 @@
-<strong>李英爱的时光线</strong>
+# LYA · 李英爱的时光线
 
-<iframe src="//player.bilibili.com/player.html?aid=67016184&amp;bvid=BV1p4411C7A2&amp;cid=116207366&amp;page=1" width="100%" height="400" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"> </iframe>
+李英爱（Lee Young Ae）影视作品与活动年表。仓库即网站源码，用 GitHub Pages 托管。
 
-<strong>李英爱官方账号</strong>
-<ul>
- 	<li style="list-style-type: none;">
-<ul>
- 	<li>instagram：<a href="https://www.instagram.com/Leeyoungae0824/">leeyoungae0824</a></li>
- 	<li>微博：<a href="https://weibo.com/u/7214188677">李英爱LeeYoungAe</a></li>
- 	<li>小红书：<a href="https://www.xiaohongshu.com/user/profile/5ba9d9ebabb1890001b20257">李英爱Lee YoungAe</a></li>
- 	<li>李英爱自有品牌官网：<a href="http://www.lya.co.kr/">LEE YOUNG AE pure botanic skincare</a></li>
-</ul>
-</li>
-</ul>
-<strong>李英爱粉丝团资讯发布</strong>（微博下，发布的资讯最丰富，爱迷互动最多）
-<ul>
- 	<li style="list-style-type: none;">
-<ul>
- 	<li>关注微博：<a href="https://weibo.com/leeyoungaeclub">李英爱的蓝牙</a></li>
- 	<li>关注Bilibili：<a href="http://space.bilibili.com/45084449">李英爱资讯台</a></li>
- 	<li>关注微信公众号：时越之爱</li>
- 	<li>关注贴吧：<a href="https://tieba.baidu.com/f?kw=%E6%9D%8E%E8%8B%B1%E7%88%B1">李英爱吧</a></li>
-</ul>
-</li>
-</ul>
-<strong>李英爱网络参考资讯</strong>
-<ul>
- 	<li style="list-style-type: none;">
-<ul>
- 	<li><a href="https://movie.douban.com/celebrity/1004933/">豆瓣-李英爱</a></li>
- 	<li><a href="https://weibo.com/ttarticle/p/show?id=2309404382821119581495">“时越之爱”存档资料</a></li>
- 	<li><a href="https://people.search.naver.com/search.naver?where=nexearch&amp;sm=tab_ppn&amp;query=%EC%9D%B4%EC%98%81%EC%95%A0&amp;os=94803&amp;ie=utf8&amp;key=PeopleService">李英爱的Naver百科</a></li>
- 	<li><a href="https://baike.baidu.com/item/%E6%9D%8E%E8%8B%B1%E7%88%B1/160659?fr=aladdin">李英爱的百度百科</a></li>
- 	<li><a href="http://people.mtime.com/960791/">时光网-李英爱</a></li>
- 	<li><a href="https://www.imdb.com/name/nm0498472/">IMDb-李英爱</a></li>
- 	<li><a href="https://movie.daum.net/person/main?personId=563">daum电影-李英爱 </a></li>
-</ul>
-&nbsp;</li>
- 	<li style="list-style-type: none;"><strong>李英爱粉丝群</strong>（求李英爱相关影视剧资源、交流分享等可以加群）
-<ul>
- 	<li><a href="http://t.cn/AiHJwHKv">微博群，李英爱粉丝1群</a></li>
- 	<li><a href="https://shang.qq.com/wpa/qunwpa?idkey=9f97d83971bece998d8f73581ece4b1eb9b1d944ca60e969a6dc02a3499c5c4a">QQ群，847088042，李英爱粉丝1群</a></li>
-</ul>
-</li>
-</ul>
-&nbsp;
+- 线上站点：<https://achezhang.github.io/LYA/>
+- 构建方式：GitHub Pages 直接读取 `main` 分支根目录，Jekyll 渲染
 
-[1991](./1991.md)
-[1992](./1992.md)
-[1993](./1993.md)
-[1994](./1994.md)
-[1995](./1995.md)
-[1996](./1996.md)
-[1997](./1997.md)
-[1998](./1998.md)
-[1999](./1999.md)
-[2000](./2000.md)
-[2001](./2001.md)
-[2002](./2002.md)
-[2003](./2003.md)
-[2004](./2004.md)
-[2005](./2005.md)
-[2006](./2006.md)
-[2007](./2007.md)
-[2008](./2008.md)
-[2009](./2009.md)
-[2010](./2010.md)
-[2011](./2011.md)
-[2012](./2012.md)
-[2013](./2013.md)
-[2014](./2014.md)
-[2015](./2015.md)
-[2016](./2016.md)
-[2017](./2017.md)
-[2018](./2018.md)
-[2019](./2019.md)
-[2020](./2020.md)
-[2021](./2021.md)
-[2022](./2022.md)
-[2023](./2023.md)
-[2024](./2024.md)
-[2025](./2025.md)
-[2026](./2026.md)
+## 目录结构
 
-[未知](./未知.md)
+```
+_config.yml          站点配置（标题、描述、默认布局）
+index.md             首页（官方账号、参考链接、年份入口）
+_layouts/default.html 全站页面模板（顶栏 + 年份切换 + 页脚）
+_includes/year-nav.html 年份切换导航
+assets/css/style.css 全站样式
+1991.md ~ 2026.md    各年份条目，一个链接一行
+未知.md              年份不详的条目
+preview.ps1          本地预览脚本（改完先看效果再提交）
+```
+
+## 新增一条资讯
+
+1. 打开对应年份的 `.md`（例如 `2026.md`），按「年份从新到旧」插到最上面：
+
+   ```html
+   <a href="https://weibo.com/..." rel="nofollow">【2026.03.01】【资讯】标题</a>
+   ```
+
+2. 提交推送：
+
+   ```powershell
+   git add -A
+   git commit -m "更新 2026 年条目"
+   git push
+   ```
+
+3. 等 1～2 分钟，线上自动更新。
+
+## 新增一个年份
+
+新建 `2027.md`，顶部加上这段（`year` 决定年份页之间「上一年 / 下一年」的顺序，务必写成数字）：
+
+```markdown
+---
+title: "2027"
+year: 2027
+---
+
+<a href="...">【2027.01.01】【资讯】标题</a>
+```
+
+首页的年份格子会自动多出 2027，无需手动改首页。
+
+## 本地预览
+
+双击或在 PowerShell 里运行：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\preview.ps1
+```
+
+浏览器会自动打开 <http://localhost:4000/LYA/>，改文件后页面自动刷新。`Ctrl + C` 停止。
+
+预览效果与线上一致：用的是同一套模板和样式；`_site/`、`.jekyll-cache/` 是构建产物，已在 `.gitignore` 中忽略。

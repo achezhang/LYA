@@ -1,0 +1,11 @@
+{%- if page.year -%}
+{%- assign yp = page.year | minus: 1 -%}
+{%- assign yn = page.year | plus: 1 -%}
+{%- assign prev_page = site.pages | where: "year", yp | first -%}
+{%- assign next_page = site.pages | where: "year", yn | first -%}
+{%- if prev_page %}<a href="{{ prev_page.url | relative_url }}" title="{{ yp }} 年">← {{ yp }}</a>{% endif -%}
+<a href="{{ '/' | relative_url }}" title="回到首页">首页</a>
+{%- if next_page %}<a href="{{ next_page.url | relative_url }}" title="{{ yn }} 年">{{ yn }} →</a>{% endif -%}
+{%- else -%}
+<a href="{{ '/' | relative_url }}">首页</a>
+{%- endif -%}

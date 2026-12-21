@@ -1,0 +1,194 @@
+* { box-sizing: border-box; }
+
+:root {
+  --ink: #22262b;
+  --ink-soft: #6b7280;
+  --line: #e8eaed;
+  --bg: #ffffff;
+  --bg-soft: #f7f8fa;
+  --accent: #b45309;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans SC", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 顶栏 */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: saturate(180%) blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 56px;
+}
+
+.brand {
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+.site-nav a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.site-nav a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: #fff7ed;
+}
+
+/* 正文 */
+main.wrap { padding-top: 32px; padding-bottom: 56px; }
+
+h1, h2, h3 { line-height: 1.35; }
+
+h1 {
+  font-size: 26px;
+  margin: 0 0 6px;
+  letter-spacing: 0.01em;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 36px 0 12px;
+  padding-left: 10px;
+  border-left: 3px solid var(--accent);
+}
+
+.hero { margin-bottom: 24px; }
+
+.hero p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+a { color: var(--accent); }
+
+article a, main a { text-underline-offset: 2px; }
+
+ul { padding-left: 1.2em; }
+
+li { margin: 4px 0; }
+
+li > strong { color: var(--ink); }
+
+iframe {
+  display: block;
+  width: 100%;
+  margin: 20px 0;
+  border: 0;
+  border-radius: 10px;
+  background: var(--bg-soft);
+}
+
+.muted { color: var(--ink-soft); font-size: 14px; }
+
+/* 年份页条目：每条一行、细线分隔，方便扫读与点按 */
+.year-page > p {
+  margin: 0;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.year-page > p:last-child { border-bottom: 0; }
+
+.year-page > p > a {
+  display: block;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.year-page > p > a:hover { color: var(--accent); text-decoration: underline; }
+
+/* 年份导航网格 */
+.year-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  gap: 10px;
+  margin: 16px 0 8px;
+}
+
+.year-chip {
+  display: block;
+  text-align: center;
+  padding: 10px 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg-soft);
+  color: var(--ink);
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.03em;
+  transition: all 0.15s ease;
+}
+
+.year-chip:hover {
+  border-color: var(--accent);
+  background: #fff7ed;
+  color: var(--accent);
+}
+
+/* 页脚 */
+.site-footer {
+  border-top: 1px solid var(--line);
+  background: var(--bg-soft);
+  padding: 24px 0 32px;
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+.site-footer .site-nav { justify-content: center; margin-bottom: 12px; }
+
+.site-footer p { margin: 0; text-align: center; }
+
+@media (max-width: 520px) {
+  body { font-size: 15px; }
+  .site-header .wrap { min-height: 52px; }
+  .brand { font-size: 15px; }
+  h1 { font-size: 22px; }
+  h2 { font-size: 17px; margin-top: 28px; }
+}

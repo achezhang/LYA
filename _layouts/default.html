@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'zh-CN' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.year %}{{ page.year }} · {% elsif page.title and page.title != '首页' %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <nav class="site-nav">{% include year-nav.html %}</nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="page{% if page.year %} year-page{% endif %}">
+      {{ content }}
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="site-nav">{% include year-nav.html %}</nav>
+      <p>{{ site.title }} · 资料整理自公开资讯 · <a href="{{ '/' | relative_url }}">回首页</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# Jekyll 构建产物
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store

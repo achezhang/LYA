@@ -1,0 +1,32 @@
+title: 李英爱的时光线
+description: 李英爱（Lee Young Ae）影视作品与活动年表，1991 年至今。
+lang: zh-CN
+
+# 项目站点发布在 https://achezhang.github.io/LYA/ 这个子路径下，
+# baseurl 必须带上仓库名，否则站内链接会指到根域名而 404。
+# 本地预览同样访问 http://localhost:4000/LYA/
+baseurl: "/LYA"
+
+# 站点由 main 分支根目录构建（GitHub Pages 默认方式），本文件即全部配置
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+
+# 不参与站点构建的文件
+exclude:
+  - README.md
+  - preview.ps1
+  - .gitignore
+  - .vscode
+
+# 所有页面默认套用自定义布局
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
