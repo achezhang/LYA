@@ -49,7 +49,7 @@ body {
 .brand {
   font-weight: 600;
   font-size: 16px;
-  color: var(--ink);
+  color: var(--accent);
   text-decoration: none;
   letter-spacing: 0.02em;
 }
@@ -63,7 +63,7 @@ body {
 }
 
 .site-nav a {
-  color: var(--ink-soft);
+  color: var(--accent);
   text-decoration: none;
   padding: 4px 10px;
   border: 1px solid var(--line);
@@ -139,7 +139,7 @@ iframe {
 .year-page > p > a {
   display: block;
   text-decoration: none;
-  color: var(--ink);
+  color: var(--accent);
 }
 
 .year-page > p > a:hover { color: var(--accent); text-decoration: underline; }
@@ -159,7 +159,7 @@ iframe {
   border: 1px solid var(--line);
   border-radius: 10px;
   background: var(--bg-soft);
-  color: var(--ink);
+  color: var(--accent);
   text-decoration: none;
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.03em;
