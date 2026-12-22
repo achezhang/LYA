@@ -30,7 +30,7 @@ html { -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  background: var(--bg);
+  background: rgba(43, 46, 51, 0.82);
   color: var(--ink);
   font-family: "GenRyuMin", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
     "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans SC", sans-serif;
@@ -207,10 +207,40 @@ iframe {
 
 .site-footer p { margin: 0; text-align: center; }
 
+/* 电脑端：固定铺满整屏的虚化人物背景层，压在底色之下、文字之上不可见遮挡 */
+.bg-portrait {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url("../img/danjang-full.jpeg") center center / cover no-repeat;
+  filter: blur(18px) brightness(0.55) saturate(0.85);
+  transform: scale(1.12); /* 放大裁掉模糊边缘 */
+  pointer-events: none;
+}
+
+/* 移动端：页面最底部的剧照图，默认隐藏，手机端显示 */
+.mobile-portrait {
+  display: none;
+}
+
 @media (max-width: 520px) {
   body { font-size: 15px; }
   .site-header .wrap { min-height: 52px; }
   .brand { font-size: 15px; }
   h1 { font-size: 22px; }
   h2 { font-size: 17px; margin-top: 28px; }
+
+  /* 手机端关闭虚化背景层，改为底部剧照 */
+  .bg-portrait { display: none; }
+
+  .mobile-portrait {
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+  .mobile-portrait img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
 }

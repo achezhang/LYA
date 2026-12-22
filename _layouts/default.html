@@ -6,9 +6,10 @@
   <title>{% if page.year %}{{ page.year }} · {% elsif page.title and page.title != '首页' %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ site.description }}">
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=4">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=5">
 </head>
 <body>
+  <div class="bg-portrait" aria-hidden="true"></div>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
@@ -28,5 +29,9 @@
       <p>{{ site.title }} · 资料整理自公开资讯 · <a href="{{ '/' | relative_url }}">回首页</a></p>
     </div>
   </footer>
+
+  <figure class="mobile-portrait">
+    <img src="{{ '/assets/img/danjang-full.jpeg' | relative_url }}" alt="李英爱《大长今》剧照">
+  </figure>
 </body>
 </html>
