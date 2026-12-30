@@ -2,14 +2,26 @@
 title: 首页
 ---
 
-<div class="hero">
-  <h1>李英爱的时光线</h1>
-  <p>1971.01.31 · 水瓶座 · 韩国首尔</p>
+<section class="hero-card">
+  <div class="hero-text">
+    <p class="hero-eyebrow">Lee Young Ae · Fan Archive</p>
+    <h1>李英爱的时光线</h1>
+    <ul class="meta-chips">
+      <li>1971.01.31</li>
+      <li>水瓶座</li>
+      <li>韩国首尔</li>
+      <li>1991–2026</li>
+    </ul>
+  </div>
+  <div class="hero-seal" aria-hidden="true">李英爱</div>
+</section>
+
+<div class="video-card">
+  <iframe src="//player.bilibili.com/player.html?aid=67016184&amp;bvid=BV1p4411C7A2&amp;cid=116207366&amp;page=1&amp;autoplay=1&amp;muted=0" title="李英爱作品混剪 · Bilibili" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
+  <p class="video-cap"><span class="dot" aria-hidden="true"></span>Bilibili · 李英爱作品混剪</p>
 </div>
 
-<iframe src="//player.bilibili.com/player.html?aid=67016184&amp;bvid=BV1p4411C7A2&amp;cid=116207366&amp;page=1&amp;autoplay=1&amp;muted=0" height="400" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
-
-<h2>按年份浏览</h2>
+<h2 id="years">按年份浏览</h2>
 
 <div class="year-grid">
 {%- assign year_pages = site.pages | where_exp: "p", "p.year" | sort: "year" | reverse -%}
