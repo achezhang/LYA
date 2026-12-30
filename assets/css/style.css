@@ -24,6 +24,8 @@
 }
 
 :root {
+  color-scheme: light dark;
+
   /* 主色：高贵紫 */
   --primary: #5b3e8f;
   --primary-hover: #4a2f78;
@@ -1005,4 +1007,108 @@ body.sheet-open { overflow: hidden; }
   .app-bar, .fab-stack, .side-portrait, .sheet, .sheet-scrim, .mobile-portrait { display: none !important; }
   body { background: #fff; }
   .page { box-shadow: none; }
+}
+
+/* =========================================================
+   暗色模式：跟随系统 / 系统级深色（Windows、macOS、iOS、Android）
+   ========================================================= */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    /* 主色：暗紫（深色面上升一档的浅薰衣草紫） */
+    --primary: #cfbcff;
+    --primary-hover: #e3d6ff;
+    --on-primary: #2c0f52;
+    --primary-container: #4a2e75;
+    --on-primary-container: #eadcff;
+
+    --secondary: #cfc0e8;
+    --on-secondary: #32234c;
+    --secondary-container: #44305e;
+    --on-secondary-container: #efdfff;
+
+    --tertiary: #e6c98f;
+    --tertiary-container: #4a3410;
+    --on-tertiary-container: #f7e8c8;
+
+    /* 深紫面：卡片比页面底色亮一档，层级靠明度差 */
+    --surface: #141019;
+    --surface-dim: #141019;
+    --surface-container-lowest: #1c1626;
+    --surface-container-low: #221b2d;
+    --surface-container: #271f33;
+    --surface-container-high: #2f2740;
+    --surface-container-highest: #3a3150;
+
+    --on-surface: #ebe4f2;
+    --on-surface-variant: #b6a9c2;
+    --outline: #918699;
+    --outline-variant: #3d3449;
+    --scrim: rgba(6, 4, 10, 0.62);
+
+    --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.5), 0 1px 3px 1px rgba(0, 0, 0, 0.3);
+    --shadow-2: 0 1px 2px rgba(0, 0, 0, 0.5), 0 2px 8px 2px rgba(0, 0, 0, 0.35);
+    --shadow-3: 0 4px 10px 3px rgba(0, 0, 0, 0.4), 0 1px 3px rgba(0, 0, 0, 0.5);
+    --shadow-4: 0 18px 40px -12px rgba(0, 0, 0, 0.7), 0 4px 12px rgba(0, 0, 0, 0.45);
+  }
+
+  body {
+    background-color: #141019;
+    background-image:
+      radial-gradient(900px 460px at 50% -160px, rgba(140, 105, 215, 0.24), rgba(140, 105, 215, 0) 70%),
+      radial-gradient(700px 420px at 8% 12%, rgba(212, 170, 90, 0.07), rgba(212, 170, 90, 0) 65%),
+      linear-gradient(180deg, #1b1526 0%, #171220 40%, #120f18 100%);
+  }
+
+  html { scrollbar-color: #3d3449 #141019; }
+
+  .app-bar { background: rgba(20, 16, 25, 0.82); }
+
+  .app-bar.is-scrolled {
+    background: rgba(20, 16, 25, 0.95);
+    box-shadow: 0 8px 24px -18px rgba(0, 0, 0, 0.9);
+  }
+
+  .brand-mark {
+    background: linear-gradient(140deg, #825fc4 0%, #4a2c7a 100%);
+    color: #f3e9ff;
+    box-shadow: var(--shadow-1), inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+  }
+
+  .hero-card {
+    background:
+      radial-gradient(120% 130% at 100% 0%, rgba(150, 110, 232, 0.34), rgba(150, 110, 232, 0) 60%),
+      radial-gradient(90% 120% at 0% 100%, rgba(212, 170, 90, 0.10), rgba(212, 170, 90, 0) 62%),
+      linear-gradient(135deg, #2d2145 0%, #251d36 62%, #1d1729 100%);
+  }
+
+  .hero-card::after { border-color: rgba(207, 188, 255, 0.16); }
+
+  .hero-card .meta-chips li {
+    background: rgba(255, 255, 255, 0.07);
+    border-color: rgba(207, 188, 255, 0.24);
+  }
+
+  .hero-seal {
+    background: linear-gradient(150deg, #8361c7 0%, #452a74 100%);
+    color: #f7ecff;
+    box-shadow: var(--shadow-3), inset 0 0 0 4px rgba(255, 255, 255, 0.16);
+  }
+
+  .video-card iframe { background: #09070d; }
+
+  .page h2::before { box-shadow: 0 0 0 3px rgba(207, 188, 255, 0.14); }
+
+  .page a { text-decoration-color: rgba(207, 188, 255, 0.42); }
+
+  .site-footer {
+    background: linear-gradient(180deg, rgba(20, 16, 25, 0), rgba(34, 27, 46, 0.9));
+  }
+
+  .side-portrait img {
+    filter: brightness(0.82) saturate(0.92) contrast(1.02);
+  }
+
+  .sheet { box-shadow: 0 -10px 40px -8px rgba(0, 0, 0, 0.75); }
 }
