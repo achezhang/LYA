@@ -31,6 +31,56 @@
     });
   }
 
+  /* 主题切换：跟随系统 → 亮色 → 暗色 循环，选择记在本地 */
+  var themeToggle = document.getElementById('themeToggle');
+  var themeMeta = document.getElementById('themeColorMeta');
+  var themeQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  var THEME_LABEL = { auto: '跟随系统', light: '亮色', dark: '暗色' };
+  var themeMode = 'auto';
+
+  try {
+    var savedTheme = localStorage.getItem('lya-theme');
+    if (savedTheme === 'light' || savedTheme === 'dark' || savedTheme === 'auto') themeMode = savedTheme;
+  } catch (e) { /* 隐私模式下无法读写，保持默认 */ }
+
+  function resolveTheme(mode) {
+    if (mode === 'dark') return 'dark';
+    if (mode === 'light') return 'light';
+    return themeQuery && themeQuery.matches ? 'dark' : 'light';
+  }
+
+  function paintTheme(mode) {
+    themeMode = mode;
+    var resolved = resolveTheme(mode);
+    var root = document.documentElement;
+    root.setAttribute('data-theme', resolved);
+    root.setAttribute('data-theme-mode', mode);
+    if (themeMeta) themeMeta.setAttribute('content', resolved === 'dark' ? '#141019' : '#fffbf4');
+    if (themeToggle) {
+      var label = '主题：' + THEME_LABEL[mode] + '（点击切换）';
+      themeToggle.setAttribute('aria-label', label);
+      themeToggle.setAttribute('title', label);
+      themeToggle.setAttribute('data-mode', mode);
+    }
+  }
+
+  paintTheme(themeMode);
+
+  if (themeToggle) {
+    themeToggle.addEventListener('click', function () {
+      var order = ['auto', 'light', 'dark'];
+      var next = order[(order.indexOf(themeMode) + 1) % order.length];
+      paintTheme(next);
+      try { localStorage.setItem('lya-theme', next); } catch (e) { /* 忽略 */ }
+    });
+  }
+
+  if (themeQuery && themeQuery.addEventListener) {
+    themeQuery.addEventListener('change', function () {
+      if (themeMode === 'auto') paintTheme('auto');
+    });
+  }
+
   /* 当前页导航高亮 */
   function normPath(p) {
     if (!p) return '/';

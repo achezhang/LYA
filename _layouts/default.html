@@ -5,11 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.year %}{{ page.year }} · {% elsif page.title and page.title != '首页' %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ site.description }}">
-  <meta name="theme-color" content="#fffbf4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#141019" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#fffbf4" id="themeColorMeta">
   <meta name="color-scheme" content="light dark">
+  <script>
+    /* 首屏决定主题，避免闪白：用户选择优先，否则跟随系统/浏览器深色偏好 */
+    (function () {
+      var root = document.documentElement;
+      var mode = 'auto';
+      try {
+        var saved = localStorage.getItem('lya-theme');
+        if (saved === 'light' || saved === 'dark' || saved === 'auto') mode = saved;
+      } catch (e) {}
+      var mql = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+      var dark = mode === 'dark' || (mode === 'auto' && mql && mql.matches);
+      root.setAttribute('data-theme', dark ? 'dark' : 'light');
+      root.setAttribute('data-theme-mode', mode);
+      var meta = document.getElementById('themeColorMeta');
+      if (meta) meta.setAttribute('content', dark ? '#141019' : '#fffbf4');
+    })();
+  </script>
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=7">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=8">
 </head>
 <body class="{% if page.year %}is-year{% elsif page.title == '首页' %}is-home{% else %}is-single{% endif %}"{% if page.year %} data-year="{{ page.year }}"{% endif %}>
 
@@ -26,7 +42,20 @@
         <span class="brand-mark" aria-hidden="true">LYA</span>
         <span class="brand-text">{{ site.title }}</span>
       </a>
-      <nav class="site-nav" aria-label="年份导航">{% include year-nav.html %}</nav>
+      <div class="app-end">
+        <nav class="site-nav" aria-label="年份导航">{% include year-nav.html %}</nav>
+        <button class="theme-toggle" type="button" id="themeToggle" aria-label="主题：跟随系统" title="主题：跟随系统">
+          <span class="theme-ico theme-ico--auto" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <span class="theme-ico theme-ico--light" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></svg>
+          </span>
+          <span class="theme-ico theme-ico--dark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20.5 13.4A8.6 8.6 0 1 1 10.6 3.5a6.9 6.9 0 0 0 9.9 9.9z"/></svg>
+          </span>
+        </button>
+      </div>
     </div>
   </header>
 
