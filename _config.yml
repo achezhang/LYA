@@ -22,6 +22,7 @@ kramdown:
 # 不参与站点构建的文件
 exclude:
   - README.md
+  - LICENSE
   - .gitignore
   - .vscode
 
