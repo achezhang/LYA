@@ -6,6 +6,7 @@ title: 首页
   <div class="hero-text">
     <p class="hero-eyebrow">Lee Young Ae · Fan Archive</p>
     <h1>李英爱的时光线</h1>
+    <p class="hero-sub">影视作品与活动年表 · 1991 年至今</p>
     <ul class="meta-chips">
       <li>1971.01.31</li>
       <li>水瓶座</li>
@@ -16,9 +17,41 @@ title: 首页
   <div class="hero-seal" aria-hidden="true">李英爱</div>
 </section>
 
+<h2 id="works">代表作</h2>
+
+<div class="works-grid">
+  <a class="work-card" href="{{ '/2003.html' | relative_url }}">
+    <span class="work-media" style="background-image:url('{{ '/assets/img/danjang-full.jpeg' | relative_url }}')"></span>
+    <span class="work-body">
+      <span class="work-title">大长今</span>
+      <span class="work-meta">2003 · 电视剧</span>
+    </span>
+  </a>
+  <a class="work-card" href="{{ '/2005.html' | relative_url }}">
+    <span class="work-media" style="background-image:url('{{ '/assets/img/sympathy-for-lady-vengeance.jpg' | relative_url }}')"></span>
+    <span class="work-body">
+      <span class="work-title">亲切的金子</span>
+      <span class="work-meta">2005 · 电影</span>
+    </span>
+  </a>
+  <a class="work-card" href="{{ '/2019.html' | relative_url }}">
+    <span class="work-media" style="background-image:url('{{ '/assets/img/bring-me-home.jpg' | relative_url }}')"></span>
+    <span class="work-body">
+      <span class="work-title">请寻找我</span>
+      <span class="work-meta">2019 · 电影</span>
+    </span>
+  </a>
+</div>
+
 <div class="video-card">
-  <iframe src="//player.bilibili.com/player.html?aid=67016184&amp;bvid=BV1p4411C7A2&amp;cid=116207366&amp;page=1&amp;autoplay=1&amp;muted=0" title="李英爱作品混剪 · Bilibili" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
+  <iframe src="//player.bilibili.com/player.html?aid=67016184&amp;bvid=BV1p4411C7A2&amp;cid=116207366&amp;page=1&amp;muted=0" title="李英爱作品混剪 · Bilibili" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
   <p class="video-cap"><span class="dot" aria-hidden="true"></span>Bilibili · 李英爱作品混剪</p>
+</div>
+
+<div class="stats">
+  <div class="stat"><span class="stat-num">1991</span><span class="stat-label">时光起点</span></div>
+  <div class="stat"><span class="stat-num">36</span><span class="stat-label">年份档案</span></div>
+  <div class="stat"><span class="stat-num">2003</span><span class="stat-label">大长今</span></div>
 </div>
 
 <h2 id="years">按年份浏览</h2>
@@ -34,12 +67,24 @@ title: 首页
 
 <h2>李英爱官方账号</h2>
 
-<ul>
-  <li>instagram：<a href="https://www.instagram.com/Leeyoungae0824/">leeyoungae0824</a></li>
-  <li>微博：<a href="https://weibo.com/u/7214188677">李英爱LeeYoungAe</a></li>
-  <li>小红书：<a href="https://www.xiaohongshu.com/user/profile/5ba9d9ebabb1890001b20257">李英爱Lee YoungAe</a></li>
-  <li>李英爱自有品牌官网：<a href="http://www.lya.co.kr/">LEE YOUNG AE pure botanic skincare</a></li>
-</ul>
+<div class="social-grid">
+  <a class="social-card" href="https://www.instagram.com/Leeyoungae0824/">
+    <span class="social-name">Instagram</span>
+    <span class="social-id">leeyoungae0824</span>
+  </a>
+  <a class="social-card" href="https://weibo.com/u/7214188677">
+    <span class="social-name">微博</span>
+    <span class="social-id">李英爱LeeYoungAe</span>
+  </a>
+  <a class="social-card" href="https://www.xiaohongshu.com/user/profile/5ba9d9ebabb1890001b20257">
+    <span class="social-name">小红书</span>
+    <span class="social-id">李英爱Lee YoungAe</span>
+  </a>
+  <a class="social-card" href="http://www.lya.co.kr/">
+    <span class="social-name">自有品牌官网</span>
+    <span class="social-id">LEE YOUNG AE pure botanic skincare</span>
+  </a>
+</div>
 
 <h2>李英爱粉丝团资讯发布</h2>
 

@@ -2,6 +2,9 @@ title: 李英爱的时光线
 description: 李英爱（Lee Young Ae）影视作品与活动年表，1991 年至今。
 lang: zh-CN
 
+# 站点时区：最后更新时间按上海时间显示（否则 site.time 会走 UTC，慢 8 小时）
+timezone: Asia/Shanghai
+
 # 已绑定自定义域名 https://lya.fan/ ，站点在根路径，baseurl 必须留空。
 # 若哪天回到 achezhang.github.io/LYA/ 这种子路径，再把 baseurl 改回 "/LYA"
 url: "https://lya.fan"
